@@ -5,6 +5,7 @@
 ## Files
 
 - [sample_requests.csv](sample_requests.csv) — eight synthetic request records; dates use ISO 8601 format and blank cells mean missing/not applicable.
+- [dashboard.md](dashboard.md) — static visual scorecard, workload breakdown and overdue exception list.
 - This README — data dictionary, measurement rules, reproducible spreadsheet formulas and validation checks.
 
 Open the CSV in Excel or Google Sheets. For the formulas below, assume headers are in row 1 and records in rows 2–9, with columns A:H matching the CSV. Dates must be imported as actual dates (not text). Set **reporting date to 2026-10-17** for the example.
@@ -48,7 +49,7 @@ Summary formulas (Excel / Google Sheets with English function names and comma se
 
 ```excel
 =IFERROR(COUNTIF(J2:J9,1)/COUNT(J2:J9),"N/A")
-=IFERROR(COUNTIF(G2:G9,"Pass")/(COUNTIF(G2:G9,"Pass")+COUNTIF(G2:G9,"Fail")),"N/A")
+=IFERROR(COUNTIFS(I2:I9,1,G2:G9,"Pass")/(COUNTIFS(I2:I9,1,G2:G9,"Pass")+COUNTIFS(I2:I9,1,G2:G9,"Fail")),"N/A")
 =SUM(L2:L9)
 =IFERROR(MEDIAN(K2:K9),"N/A")
 ```
@@ -67,6 +68,6 @@ Format the first two cells as percentages. The formulas intentionally use the or
 
 ## Next possible iteration
 
-Create an Excel/Sheets dashboard with status counts, weekly trends, owner workload and data-quality alerts. A production workflow would also require access controls, a documented data dictionary, privacy review and change history.
+The [static dashboard](dashboard.md) now illustrates status counts, owner workload and overdue exceptions. A future iteration could add an interactive Excel/Sheets workbook and weekly trends. A production workflow would also require access controls, a documented data dictionary, privacy review and change history.
 
 **Scope:** Synthetic learning artifact only; no hospital, patient, employer or client information.
