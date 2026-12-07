@@ -26,7 +26,7 @@ Use semicolons instead of commas if your spreadsheet locale requires them. The e
 | Missing | 1 | Arrange initial training |
 | Review | 1 | Resolve evidence or date issue |
 
-Valid documented coverage (Current + Due soon) = 5/8 = **62.5%**. Renewal backlog (Due soon + Expired) = 3/8 = **37.5%**. Missing and Review remain in the denominator and are tracked separately. Example coverage formula: `=(COUNTIF(F2:F9,"Current")+COUNTIF(F2:F9,"Due soon"))/COUNTA(A2:A9)`.
+Valid documented coverage (Current + Due soon) = 5/8 = **62.5%**. Renewal backlog (Due soon + Expired) = 4/8 = **50%**. Missing and Review remain in the denominator and are tracked separately. Example coverage formula: `=(COUNTIF(F2:F9,"Current")+COUNTIF(F2:F9,"Due soon"))/COUNTA(A2:A9)`.
 
 ## Quality controls and boundary checks
 
