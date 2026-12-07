@@ -2,7 +2,7 @@
 
 **Quality Operations | Process Improvement | Technical Documentation**
 
-I'm a Brazilian healthcare professional with experience in hospital operations, team supervision, quality controls, process standardization, and technical documentation.
+I'm a Brazilian nursing manager with experience in hospital operations, team supervision, quality controls, process standardization, and technical documentation.
 
 My work has involved coordinating operational routines, reviewing procedures, monitoring records and indicators, and improving the consistency of day-to-day processes. I'm now expanding these skills toward remote roles in quality assurance, operations support, documentation, and data quality.
 
@@ -28,7 +28,7 @@ My independent portfolio uses **fictional data and scenarios**:
 
 1. [**Administrative Process Documentation**](portfolio/administrative-process/README.md) — published demonstration: workflow map, standard procedure, quality checklist and KPI definitions.
 2. [**Operational KPI Tracker**](portfolio/operational-kpi-tracker/README.md) — published synthetic CSV dataset, spreadsheet formulas, KPI definitions and validation checks.
-3. **Training and Certificate Tracker (planned)** — training records and expiry-date controls.
+3. [**Training and Certificate Tracker**](portfolio/training-certificate-tracker/README.md) — synthetic training register, renewal alerts, evidence checks and coverage metrics.
 
 These are independent demonstrations, not commissioned client work or evidence of measured business results.
 
