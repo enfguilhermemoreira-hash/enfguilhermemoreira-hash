@@ -6,6 +6,7 @@
 
 - [sample_requests.csv](sample_requests.csv) — eight synthetic request records; dates use ISO 8601 format and blank cells mean missing/not applicable.
 - [dashboard.md](dashboard.md) — static visual scorecard, workload breakdown and overdue exception list.
+- [kpi_queries.sql](kpi_queries.sql) — SQLite CLI demonstration of the same four KPIs, overdue exception queue and basic data checks.
 - This README — data dictionary, measurement rules, reproducible spreadsheet formulas and validation checks.
 
 Open the CSV in Excel or Google Sheets. For the formulas below, assume headers are in row 1 and records in rows 2–9, with columns A:H matching the CSV. Dates must be imported as actual dates (not text). Set **reporting date to 2026-10-17** for the example.
@@ -65,6 +66,10 @@ Format the first two cells as percentages. The formulas intentionally use the or
 5. Reconcile counts before reporting: **5 Closed, 1 Open, 1 Waiting for information, 1 Duplicate**.
 6. Confirm the four summary results against the worked example above.
 7. Keep the reporting date explicit; overdue backlog changes as time passes.
+
+## SQL reproduction
+
+With SQLite CLI 3.25 or later, run `sqlite3 :memory: < kpi_queries.sql` from this directory. The script imports the supplied CSV, calculates the four KPIs and lists overdue requests. Expected output: 60%, 60%, 2, 6 days; overdue IDs REQ-004 and REQ-005; zero validation exceptions. SQL NULL represents an undefined rate. These expected values were independently recalculated from the CSV; the SQL script has not been executed in SQLite in this update. Validate inputs before using the queries on any other dataset. This is an assisted demonstration, not a claim of professional SQL proficiency.
 
 ## Next possible iteration
 
